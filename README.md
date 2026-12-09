@@ -1,8 +1,8 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=190&section=header&text=SEU%20NOME&fontSize=42&fontColor=ffffff)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=190&section=header&text=%20Estela&fontSize=42&fontColor=ffffff)
 
-# Olá, eu sou Estela!
+# Olá, eu sou Estela de Souza Martins!
 
 **Estudante de Desenvolvimento de Sistemas**
 
@@ -71,7 +71,7 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/estela-de-souza-martins-936a5b370/
-- E-mail: estelamartins735@Gmail.com
+- E-mail: estelamartins735@gmail.com
 
 <div align="center">
 
